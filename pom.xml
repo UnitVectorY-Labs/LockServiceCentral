@@ -109,6 +109,14 @@
                 <scope>import</scope>
             </dependency>
             <dependency>
+                <!-- Import before the GCP BOM, which also manages OpenTelemetry. -->
+                <groupId>io.opentelemetry</groupId>
+                <artifactId>opentelemetry-bom</artifactId>
+                <version>${opentelemetry.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+            <dependency>
                 <groupId>com.google.cloud</groupId>
                 <artifactId>spring-cloud-gcp-dependencies</artifactId>
                 <version>${spring-cloud-gcp-dependencies.version}</version>
