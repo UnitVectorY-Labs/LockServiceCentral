@@ -82,7 +82,7 @@
         <httpcore5.version>5.4.3</httpcore5.version>
         <opentelemetry.version>1.68.0</opentelemetry.version>
         <tomcat.version>10.1.59</tomcat.version>
-        <guava.version>33.7.2-jre</guava.version>
+        <guava.version>33.8.0-jre</guava.version>
     </properties>
 
     <dependencyManagement>
